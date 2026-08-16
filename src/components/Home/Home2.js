@@ -13,37 +13,36 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I’m an AI/ML Engineer who loves turning ideas into intelligent,
+              real-world systems. Over time, I’ve explored several
+              technologies and found my passion in building models and
+              applications that people actually find useful.
               <br />
               <br />
               I’m proficient in
               <i>
-                <b className="purple">
-                  {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
-                </b>
+                <b className="purple"> Python, C++, and JavaScript </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+              — and I enjoy working across the full ML pipeline, from data to
+              deployment.
               <br />
               <br />
-              My key areas of interest include developing
+              My key areas of interest include
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  Machine Learning, Deep Learning, and Generative AI,{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
+              along with building Agentic AI systems and exploring LLM
+              fine-tuning.
               <br />
               <br />
               Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              <b className="purple"> Transformers </b> and frameworks like{" "}
               <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple">LangChain</b> and{" "}
+                <b className="purple">LangGraph</b>.
               </i>
             </p>
           </Col>
